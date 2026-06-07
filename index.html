@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio of Bach</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="preload">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+    </script>
+    <div id="particles-container"></div>
+
+    <header>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" data-page="page-home" class="active">Trang chủ</a></li>
+                <li><a href="#" data-page="page-home" data-scroll="section-about">Về mình</a></li>
+                <li><a href="#" data-page="page-home" data-scroll="section-portfolio">Dự án</a></li>
+                <li><a href="#" data-page="page-home" data-scroll="section-summary">Tổng kết</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main id="page-home" class="spa-page active">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-title">
+                    <h1>DIGITAL<br>PORTFOLIO</h1>
+                </div>
+                <div class="hero-desc">
+                    <p>Một nơi lưu trữ nhỏ của một sinh viên K70A-DS1 trong quá trình học tập môn CNS.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="creations">
+            <div class="container">
+                <style>
+                    @keyframes blink {
+
+                        0%,
+                        100% {
+                            opacity: 1;
+                        }
+
+                        50% {
+                            opacity: 0;
+                        }
+                    }
+
+                    .mac-btn {
+                        transition: transform 0.2s ease;
+                    }
+
+                    .mac-btn:hover {
+                        transform: scale(1.3);
+                    }
+                </style>
+
+                <div class="terminal-container"
+                    style="width: 100%; max-width: 100%; margin: 40px 0 0 0; background: #000000; border-radius: 12px; border: 1px solid #333; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.5); font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace; color: #e0e0e0; font-size: 1.1rem; line-height: 1.6; text-align: left; min-height: 450px;">
+                    <div class="terminal-header"
+                        style="background: #2d2d2d; padding: 12px 20px; display: flex; align-items: center; border-bottom: 1px solid #111;">
+                        <div class="terminal-buttons" style="display: flex; gap: 8px;">
+                            <div class="mac-btn"
+                                style="width: 14px; height: 14px; border-radius: 50%; background: #ff5f56; cursor: pointer;">
+                            </div>
+                            <div class="mac-btn"
+                                style="width: 14px; height: 14px; border-radius: 50%; background: #ffbd2e; cursor: pointer;">
+                            </div>
+                            <div class="mac-btn"
+                                style="width: 14px; height: 14px; border-radius: 50%; background: #27c93f; cursor: pointer;">
+                            </div>
+                        </div>
+                        <div class="terminal-title"
+                            style="flex: 1; text-align: center; color: #ccc; font-size: 0.95rem; font-weight: 600; margin-right: 58px;">
+                            📁 dgtpf — -zsh — 80x24</div>
+                    </div>
+
+                    <div class="terminal-body" style="padding: 20px 30px; font-weight: 500;">
+                        <div style="margin-bottom: 8px;">Last login: Sat May 30 12:22:17 on ttys000</div>
+                        <div style="margin-bottom: 8px;">
+                            <span>(base) dgtpf@dgtpf-MacBook-Pro ~ % </span>
+                            <span style="color: #ffffff;">sudo echo "Welcome to my page! o/"</span>
+                        </div>
+                        <div style="margin-bottom: 8px;">Password:</div>
+                        <div style="margin-bottom: 8px;">Welcome to my page! o/</div>
+                        <div style="margin-bottom: 8px;">
+                            <span>(base) dgtpf@dgtpf-MacBook-Pro ~ % </span>
+                            <span style="color: #ffffff;">sudo echo "Hope you have fun exploring! (=ʘᆽʘ=)∫ "</span>
+                        </div>
+                        <div style="margin-bottom: 8px;">Hope you have fun exploring! (=ʘᆽʘ=)∫ </div>
+                        <div>
+                            <span>(base) dgtpf@dgtpf-MacBook-Pro ~ % </span>
+                            <span class="typing-cursor"
+                                style="display: inline-block; width: 10px; height: 1.1em; background: #e0e0e0; margin-left: 5px; vertical-align: middle; animation: blink 1s step-end infinite;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-about" class="home-about">
+            <div class="container">
+                <div class="home-about-grid">
+                    <div class="home-about-top-left">
+                        <h2>VỀ MÌNH</h2>
+                    </div>
+                    <div class="home-about-top-right">
+                        <!-- Image removed as requested -->
+                    </div>
+                    <div class="home-about-bottom-left">
+                        <img src="images/me.png" alt="Đặng Xuân Bách">
+                    </div>
+                    <div class="home-about-bottom-right">
+                        <h3>Đôi nét về mình</h3>
+                        <p style="margin-bottom: 30px;">Một người rất <strong>thư giãn</strong> trong mọi hoàn cảnh, dù
+                            là khó đến đâu.</p>
+
+                        <ul class="about-list"
+                            style="list-style: none; padding-left: 0; margin-bottom: 40px; line-height: 2; font-size: 1.4rem;">
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg> <span><strong>Họ và tên:</strong>
+                                    Đặng Xuân Bách</span></li>
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                                    <line x1="16" x2="16" y1="2" y2="6" />
+                                    <line x1="8" x2="8" y1="2" y2="6" />
+                                    <line x1="3" x2="21" y1="10" y2="10" />
+                                </svg> <span><strong>Ngày sinh:</strong>
+                                    16/08/2007</span></li>
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg> <span><strong>Lớp:</strong>
+                                    K70A-DS1 — Đại học Công nghệ, ĐHQGHN (UET)</span></li>
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <path
+                                        d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16" />
+                                </svg> <span><strong>Sở thích:</strong>
+                                    Học những điều mới, mày mò các công cụ, khám phá bản thân.</span></li>
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                                </svg> <span><strong>Châm ngôn:</strong>
+                                    "<i style="color: #db4a39">Giữ bản thân một cái đầu lạnh.</i>"</span></li>
+                            <li style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 15px;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                    fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="opacity: 0.8; margin-top: 8px; flex-shrink: 0;">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <circle cx="12" cy="12" r="6" />
+                                    <circle cx="12" cy="12" r="2" />
+                                </svg> <span><strong>Định hướng:</strong>
+                                    Không ngừng cải thiện bản thân.</span></li>
+                        </ul>
+                        <!-- Removed Learn More button as requested -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-portfolio" class="home-portfolio">
+            <div class="container">
+                <h2 class="section-title"
+                    style="text-align: center; font-family: var(--font-heading); font-size: 3.5rem; font-weight: 400; margin-bottom: 60px;">
+                    DỰ ÁN</h2>
+                <div class="home-portfolio-grid">
+
+                    <a href="#" data-page="page-work-1" class="replica-card center-card"
+                        style="--ac: #f83600; --ac-grad: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder">
+                                    <path
+                                        d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+                                </svg></div>
+                            <div class="rc-number">01</div>
+                        </div>
+                        <h3 class="rc-title">Quản lý thư mục & tệp tin</h3>
+                        <p class="rc-desc">Hướng dẫn cơ bản về quản lý tệp và thư mục trên hệ điều hành Windows để tổ
+                            chức dữ liệu một cách khoa học và chuyên nghiệp.</p>
+                    </a>
+
+                    <a href="#" data-page="page-work-2" class="replica-card center-card"
+                        style="--ac: #ff0844; --ac-grad: linear-gradient(135deg, #ff512f 0%, #dd2476 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search">
+                                    <circle cx="11" cy="11" r="8" />
+                                    <path d="m21 21-4.3-4.3" />
+                                </svg></div>
+                            <div class="rc-number">02</div>
+                        </div>
+                        <h3 class="rc-title">Tìm kiếm & Đánh giá thông tin</h3>
+                        <p class="rc-desc">Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng
+                            tin cậy phục vụ quá trình nghiên cứu chuyên sâu.</p>
+                    </a>
+
+                    <a href="#" data-page="page-work-3" class="replica-card center-card"
+                        style="--ac: #ff512f; --ac-grad: linear-gradient(135deg, #f09819 0%, #edde5d 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot">
+                                    <path d="M12 8V4H8" />
+                                    <rect width="16" height="12" x="4" y="8" rx="2" />
+                                    <path d="M2 14h2" />
+                                    <path d="M20 14h2" />
+                                    <path d="M15 13v2" />
+                                    <path d="M9 13v2" />
+                                </svg></div>
+                            <div class="rc-number">03</div>
+                        </div>
+                        <h3 class="rc-title">Thiết kế Prompt thông minh</h3>
+                        <p class="rc-desc">Phân tích và so sánh hiệu quả của các phiên bản prompt khác nhau trong các
+                            tác vụ học tập cốt lõi để tìm ra phương pháp tối ưu.</p>
+                    </a>
+
+                    <a href="#" data-page="page-work-4" class="replica-card center-card"
+                        style="--ac: #ff9a44; --ac-grad: linear-gradient(135deg, #ff512f 0%, #dd2476 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg></div>
+                            <div class="rc-number">04</div>
+                        </div>
+                        <h3 class="rc-title">Công cụ hợp tác trực tuyến</h3>
+                        <p class="rc-desc">Ứng dụng các công cụ hợp tác trực tuyến để hoàn thành dự án nhóm một cách
+                            hiệu quả và minh bạch.</p>
+                    </a>
+
+                    <a href="#" data-page="page-work-5" class="replica-card center-card"
+                        style="--ac: #f09819; --ac-grad: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette">
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.46 2 12 2z" />
+                                </svg></div>
+                            <div class="rc-number">05</div>
+                        </div>
+                        <h3 class="rc-title">Sáng tạo nội dung với AI</h3>
+                        <p class="rc-desc">Mục tiêu của dự án là tạo ra một bài viết phân tích sâu sắc về sự chuyển dịch
+                            của môi trường làm việc từ xa sang mô hình Hybrid working.</p>
+                    </a>
+
+                    <a href="#" data-page="page-work-6" class="replica-card center-card"
+                        style="--ac: #ff9a44; --ac-grad: linear-gradient(135deg, #ff512f 0%, #dd2476 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale">
+                                    <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                                    <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                                    <path d="M7 21h10" />
+                                    <path d="M12 3v18" />
+                                    <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+                                </svg></div>
+                            <div class="rc-number">06</div>
+                        </div>
+                        <h3 class="rc-title">Đạo đức sử dụng AI</h3>
+                        <p class="rc-desc">Trong bối cảnh chuyển đổi số mạnh mẽ, trí tuệ nhân tạo (AI) đang ngày càng
+                            được ứng dụng rộng rãi trong giáo dục đại học.</p>
+                    </a>
+
+                </div>
+
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#" class="btn btn-explore" data-page="page-portfolio">XEM THÊM</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-summary" class="offerings">
+            <div class="container">
+                <div class="offerings-header">
+                    <h2 style="margin: 0; text-transform: uppercase;">TỔNG KẾT</h2>
+                </div>
+                <div class="offerings-grid">
+                    <div class="offering-box">
+                        <h3>Kiến thức học được</h3>
+                        <p>Làm chủ không gian số không đơn thuần là thao tác kỹ thuật, mà là nghệ thuật quản trị, thiết
+                            kế và chắt lọc thông tin.</p>
+                    </div>
+                    <div class="offering-box">
+                        <h3>Những khó khăn</h3>
+                        <p>Mọi rào cản về thuật toán hay khoảng cách thời gian đều có thể được san lấp bởi sự chủ động
+                            và tính kỷ luật hệ thống.</p>
+                    </div>
+                    <div class="offering-box">
+                        <h3>Những bài học</h3>
+                        <p>Sự giao thoa hoàn hảo giữa dấu ấn sáng tạo cá nhân và tốc độ ưu việt của AI chính là chìa
+                            khóa mở ra hiệu suất vô hạn.</p>
+                    </div>
+                    <div class="offering-box">
+                        <h3>Phát triển tương lai</h3>
+                        <p>Xây dựng kỷ luật số và rèn luyện tư duy hệ thống ngày hôm nay chính là bệ phóng vững vàng
+                            nhất cho kỷ nguyên dữ liệu ngày mai.</p>
+                    </div>
+                </div>
+                <div class="offerings-footer">
+                    <a href="#" data-page="page-summary" class="btn btn-explore">Xem Thêm</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- page-about removed -->
+
+    <main id="page-portfolio" class="spa-page" style="display:none;">
+        <section class="page-header" style="padding-top: 220px; padding-bottom: 60px;">
+            <div class="container" style="text-align: left;">
+                <p
+                    style="text-transform: uppercase; letter-spacing: 2px; font-size: 1rem; color: #777; margin-bottom: 10px; font-weight: 600;">
+                    SẢN PHẨM ĐÃ THỰC HIỆN</p>
+                <h1 style="font-size: 6rem; font-weight: 400; text-transform: uppercase; margin-bottom: 60px;">Dự án
+                </h1>
+                <p
+                    style="max-width: 100%; font-size: 1.15rem; font-weight: 400; line-height: 1.9; color: var(--muted-text); font-family: var(--font-body); letter-spacing: 0.5px;">
+                    Môn học
+                    "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo" cung cấp những kiến thức và kỹ năng nền tảng về
+                    công nghệ số, tìm kiếm và đánh giá thông tin, sử dụng công cụ trực tuyến, khai thác AI tạo sinh và
+                    ứng dụng AI có trách nhiệm trong học tập. Các nội dung dưới đây là những sản phẩm tiêu biểu được
+                    thực hiện trong quá trình học tập môn học này.</p>
+            </div>
+        </section>
+
+        <section class="portfolio" style="padding-top: 60px; padding-bottom: 120px;">
+            <div class="container">
+                <div class="portfolio-full-grid">
+
+                    <a href="#" data-page="page-work-1" class="replica-card center-card"
+                        style="--ac: #ff0844; --ac-grad: linear-gradient(135deg, #ff512f 0%, #dd2476 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder">
+                                    <path
+                                        d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+                                </svg></div>
+                            <div class="rc-number">01</div>
+                        </div>
+                        <h3 class="rc-title">Quản lý thư mục & tệp tin</h3>
+
+                    </a>
+
+                    <a href="#" data-page="page-work-2" class="replica-card center-card"
+                        style="--ac: #ff0844; --ac-grad: linear-gradient(135deg, #f09819 0%, #edde5d 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search">
+                                    <circle cx="11" cy="11" r="8" />
+                                    <path d="m21 21-4.3-4.3" />
+                                </svg></div>
+                            <div class="rc-number">02</div>
+                        </div>
+                        <h3 class="rc-title">Tìm kiếm & Đánh giá thông tin</h3>
+
+                    </a>
+
+                    <a href="#" data-page="page-work-3" class="replica-card center-card"
+                        style="--ac: #f83600; --ac-grad: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot">
+                                    <path d="M12 8V4H8" />
+                                    <rect width="16" height="12" x="4" y="8" rx="2" />
+                                    <path d="M2 14h2" />
+                                    <path d="M20 14h2" />
+                                    <path d="M15 13v2" />
+                                    <path d="M9 13v2" />
+                                </svg></div>
+                            <div class="rc-number">03</div>
+                        </div>
+                        <h3 class="rc-title">Thiết kế Prompt thông minh</h3>
+
+                    </a>
+
+                    <a href="#" data-page="page-work-4" class="replica-card center-card"
+                        style="--ac: #ff9a44; --ac-grad: linear-gradient(135deg, #f09819 0%, #edde5d 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg></div>
+                            <div class="rc-number">04</div>
+                        </div>
+                        <h3 class="rc-title">Công cụ hợp tác trực tuyến</h3>
+
+                    </a>
+
+                    <a href="#" data-page="page-work-5" class="replica-card center-card"
+                        style="--ac: #f09819; --ac-grad: linear-gradient(135deg, #f12711 0%, #f5af19 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette">
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.46 2 12 2z" />
+                                </svg></div>
+                            <div class="rc-number">05</div>
+                        </div>
+                        <h3 class="rc-title">Sáng tạo nội dung với AI</h3>
+
+                    </a>
+
+                    <a href="#" data-page="page-work-6" class="replica-card center-card"
+                        style="--ac: #f09819; --ac-grad: linear-gradient(135deg, #f12711 0%, #f5af19 100%);">
+                        <div class="rc-icon-group">
+                            <div class="rc-icon-svg"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale">
+                                    <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                                    <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                                    <path d="M7 21h10" />
+                                    <path d="M12 3v18" />
+                                    <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+                                </svg></div>
+                            <div class="rc-number">06</div>
+                        </div>
+                        <h3 class="rc-title">Đạo đức sử dụng AI</h3>
+
+                    </a>
+
+                </div>
+
+                <div class="work-nav"
+                    style="border-top: none; justify-content: center; margin-top: 80px; margin-bottom: 0;">
+                    <a href="#" data-page="page-home" class="btn work-nav-btn">Trở về trang chính</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- ═══════════ PORTFOLIO DETAIL PAGES ═══════════ -->
+
+    <!-- Work 1 -->
+    <main id="page-work-1" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">01 / 06</span>
+                    <h1>Hướng dẫn quản lý tệp và thư mục cơ bản</h1>
+                    <p class="article-date">08 tháng 03, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Hướng dẫn cơ bản về quản lý tệp và thư mục trên hệ điều hành Windows để tổ chức dữ liệu một cách
+                        khoa học và chuyên nghiệp.</p>
+                    <h3>QUÁ TRÌNH</h3>
+                    <p><strong>1. Mở File Explorer:</strong> Nhấn tổ hợp phím Windows + E hoặc nhấp vào biểu tượng thư
+                        mục màu vàng trên thanh tác vụ.</p>
+                    <img src="pages/cns 1/1.png" class="step-img">
+                    <p><strong>2. Truy cập ổ đĩa/thư mục:</strong> Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào
+                        một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục
+                        Documents.</p>
+                    <img src="pages/cns 1/2.png" class="step-img">
+                    <p><strong>3. Tạo thư mục mới:</strong> Nhấp chuột phải vào một khoảng trống -> chọn New -> Folder.
+                        Đặt tên thư mục là <code>ThucHanh_hotensinhvien</code> (ví dụ: ThucHanh_NguyenVanA). Nhấn Enter.
+                    </p>
+                    <img src="pages/cns 1/3.1.png" class="step-img">
+                    <img src="pages/cns 1/3.2.png" class="step-img">
+                    <img src="pages/cns 1/3.3.png" class="step-img">
+                    <p><strong>4. Vào thư mục vừa tạo:</strong> Nhấp đúp vào thư mục ThucHanh_NguyenVanA.</p>
+                    <img src="pages/cns 1/4.png" class="step-img">
+                    <p><strong>5. Tạo tệp tin văn bản:</strong> Nhấp chuột phải vào khoảng trống -> New -> Text
+                        Document. Đặt tên là <code>GhiChu.txt</code>. Nhấn Enter.</p>
+                    <img src="pages/cns 1/5.1.png" class="step-img">
+                    <img src="pages/cns 1/5.2.png" class="step-img">
+                    <img src="pages/cns 1/5.3.png" class="step-img">
+                    <p><strong>6. Đổi tên tệp tin:</strong> Nhấp chuột phải vào tệp <code>GhiChu.txt</code> -> chọn
+                        Rename. Đổi tên thành <code>GhiChuQuanTrong.txt</code>. Nhấn Enter.</p>
+                    <img src="pages/cns 1/6.1.png" class="step-img">
+                    <img src="pages/cns 1/6.2.png" class="step-img">
+                    <img src="pages/cns 1/6.3.png" class="step-img">
+                    <p><strong>7. Tạo thư mục con:</strong> Trong thư mục ThucHanh_NguyenVanA, nhấp chuột phải -> New ->
+                        Folder. Đặt tên là <code>TaiLieu</code>.</p>
+                    <img src="pages/cns 1/7.1.png" class="step-img">
+                    <img src="pages/cns 1/7.2.png" class="step-img">
+                    <img src="pages/cns 1/7.3.png" class="step-img">
+                    <p><strong>8. Sao chép tệp tin (Copy & Paste):</strong><br>
+                        Nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> chọn Copy (hoặc chọn tệp rồi nhấn
+                        Ctrl + C).<br>
+                        Nhấp đúp vào thư mục <code>TaiLieu</code>, nhấp chuột phải vào khoảng trống bên trong -> chọn
+                        Paste (hoặc nhấn Ctrl + V). Bây giờ bạn có một bản sao của tệp trong thư mục
+                        <code>TaiLieu</code>.
+                    </p>
+                    <img src="pages/cns 1/8.1.png" class="step-img">
+                    <img src="pages/cns 1/8.2.png" class="step-img">
+                    <p><strong>9. Di chuyển tệp tin (Cut & Paste):</strong><br>
+                        Quay lại thư mục ThucHanh_NguyenVanA. Tạo một tệp mới tên là <code>DiChuyen.txt</code>.<br>
+                        Nhấp chuột phải vào tệp <code>DiChuyen.txt</code> -> chọn Cut (hoặc chọn tệp rồi nhấn Ctrl +
+                        X).<br>
+                        Nhấp đúp vào thư mục <code>TaiLieu</code>, nhấp chuột phải vào khoảng trống -> chọn Paste (hoặc
+                        nhấn Ctrl + V). Tệp gốc đã biến mất khỏi vị trí cũ và chỉ còn ở vị trí mới.</p>
+                    <img src="pages/cns 1/9.1.png" class="step-img">
+                    <img src="pages/cns 1/9.2.png" class="step-img">
+                    <img src="pages/cns 1/9.3.png" class="step-img">
+                    <p><strong>10. Xóa tệp tin:</strong> Trong thư mục <code>TaiLieu</code>, nhấp chuột phải vào tệp
+                        <code>GhiChuQuanTrong.txt</code> -> chọn Delete. Tệp sẽ được chuyển vào Thùng rác (Recycle Bin).
+                    </p>
+                    <img src="pages/cns 1/10.1.png" class="step-img">
+                    <img src="pages/cns 1/10.2.png" class="step-img">
+                    <p><strong>11. Xóa vĩnh viễn:</strong> Chọn tệp <code>DiChuyen.txt</code>, nhấn giữ phím Shift và
+                        nhấn phím Delete. Một cảnh báo sẽ hiện ra. Nếu đồng ý, tệp sẽ bị xóa vĩnh viễn mà không qua
+                        Thùng rác.</p>
+                    <img src="pages/cns 1/11.png" class="step-img">
+                    <p><strong>12. Khôi phục từ Thùng rác (Tùy chọn):</strong> Tìm biểu tượng Recycle Bin trên màn hình
+                        nền, nhấp đúp để mở. Tìm tệp <code>GhiChuQuanTrong.txt</code> đã xóa, nhấp chuột phải vào nó và
+                        chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.</p>
+                    <img src="pages/cns 1/12.1.png" class="step-img">
+                    <img src="pages/cns 1/12.2.png" class="step-img">
+                    <h3>KẾT LUẬN</h3>
+                    <p>Kỹ năng quản lý tệp tin một cách khoa học là nền tảng bắt buộc để làm việc nhóm và nghiên cứu
+                        hiệu quả trong môi trường số.</p>
+                    <a href="https://docs.google.com/document/d/1oEyeIiy_YpgjItRt6HjzlCZxMZsG-bJS" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left"></div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right">
+                        <a href="#" data-page="page-work-2" class="btn work-nav-btn">Bài tiếp theo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Work 2 -->
+    <main id="page-work-2" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">02 / 06</span>
+                    <h1>Tìm kiếm và đánh giá thông tin học thuật</h1>
+                    <p class="article-date">22 tháng 08, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng tin cậy phục vụ quá
+                        trình nghiên cứu chuyên sâu.</p>
+                    <h3>QUÁ TRÌNH</h3>
+                    <h4>1. Tìm kiếm thông tin từ các nguồn:</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>STT</th>
+                                <th>Tiêu đề / Chủ đề</th>
+                                <th>Tác giả</th>
+                                <th>Năm</th>
+                                <th>Loại tài liệu</th>
+                                <th>Nguồn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="6"><strong>Cơ sở dữ liệu học thuật</strong></td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>Data Migration From SQL to MongoDB</td>
+                                <td>Nuzhat F. Shaikh</td>
+                                <td>2018</td>
+                                <td>Bài báo khoa học</td>
+                                <td>ResearchGate</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Overcoming Data Consistency Challenges in Cloud Database Migrations</td>
+                                <td>Godwin Olaoye, Oluwasemilore John</td>
+                                <td>2025</td>
+                                <td>Bài báo tiền in</td>
+                                <td>Preprints.org</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Key aspects for a secure migration of Databases to the Cloud: Challenges and
+                                    Solutions</td>
+                                <td>Yadira-Jazmín Pérez-Castillo, et al.</td>
+                                <td>2025</td>
+                                <td>Bài báo khoa học</td>
+                                <td>CIC-IPN</td>
+                            </tr>
+                            <tr>
+                                <td colspan="6"><strong>Tạp chí khoa học chuyên ngành</strong></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>A Review on Database Migration Strategies, Techniques and Tools</td>
+                                <td>Elamparithi Maniezhilan, V. Anuratha</td>
+                                <td>2015</td>
+                                <td>Bài báo đánh giá</td>
+                                <td>World Journal of Computer Application and Technology</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Data-Driven Migration Strategies: Leveraging GenAI for Relational to NoSQL Cloud
+                                    Database Migrations</td>
+                                <td>Anil Malakar</td>
+                                <td>2025</td>
+                                <td>Bài báo khoa học</td>
+                                <td>International Journal Of Engineering And Computer Science</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Multi-cloud database migration: Strategies for seamless data portability</td>
+                                <td>Ellavarasan Asokan</td>
+                                <td>2025</td>
+                                <td>Bài báo đánh giá</td>
+                                <td>WJARR</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>Security-Aware Database Migration Planning</td>
+                                <td>Utku Umur Acikalin, et al.</td>
+                                <td>2023</td>
+                                <td>Bài báo khoa học</td>
+                                <td>Constraints (Springer)</td>
+                            </tr>
+                            <tr>
+                                <td colspan="6"><strong>Sách chuyên khảo</strong></td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>Principles of Data Integration</td>
+                                <td>AnHai Doan, Alon Halevy, Zachary Ives</td>
+                                <td>2012</td>
+                                <td>Sách chuyên khảo</td>
+                                <td>Elsevier / Morgan Kaufmann</td>
+                            </tr>
+                            <tr>
+                                <td colspan="6"><strong>Các nguồn mở</strong></td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>Best practices for AWS Database Migration Service</td>
+                                <td>Amazon Web Services</td>
+                                <td>2025-2026</td>
+                                <td>Tài liệu kỹ thuật</td>
+                                <td>AWS Documentation</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>Cloud Migration Best Practices: Step-by-Step Guide for 2026</td>
+                                <td>Susan Miller</td>
+                                <td>2026</td>
+                                <td>Bài viết chuyên môn</td>
+                                <td>BridgeView IT Consulting</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>Database Migration tool of choice?</td>
+                                <td>N/A</td>
+                                <td>2022</td>
+                                <td>Thảo luận diễn đàn</td>
+                                <td>Erlang Forums</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h4>2. Đánh giá độ tin cậy:</h4>
+                    <p><strong>Thang độ tin cậy:</strong><br>
+                        5 (Rất cao): Nguồn học thuật xuất sắc, tác giả đầu ngành hoặc NXB uy tín, có phương pháp rõ
+                        ràng.<br>
+                        4 (Cao): Nguồn học thuật tốt, uy tín, thiếu một số thông tin hoặc hơi cũ về một số phương
+                        diện.<br>
+                        3 (Trung bình): Nguồn học thuật tốt, uy tín nhưng đã khá cũ, hoặc chưa rõ quy trình kiểm
+                        duyệt.<br>
+                        2 (Thấp): Nguồn phi học thuật.<br>
+                        1 (Rất thấp): Nguồn ẩn danh, nội bộ, không thể kiểm chứng.</p>
+
+                    <h3>Bảng đánh giá:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tiêu đề / Chủ đề</th>
+                                <th>Tác giả</th>
+                                <th>Phương pháp nghiên cứu</th>
+                                <th>Tính cập nhật</th>
+                                <th>Độ tin cậy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="5"><strong>Cơ sở dữ liệu học thuật</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Data Migration From SQL to MongoDB</td>
+                                <td>Nuzhat F. Shaikh</td>
+                                <td>Nghiên cứu thực nghiệm</td>
+                                <td>Khá (2018)</td>
+                                <td>4/5</td>
+                            </tr>
+                            <tr>
+                                <td>Overcoming Data Consistency Challenges in Cloud Database Migrations</td>
+                                <td>Godwin Olaoye, Oluwasemilore John</td>
+                                <td>Phân tích thực tiễn</td>
+                                <td>Rất cao (2025)</td>
+                                <td>3.5/5</td>
+                            </tr>
+                            <tr>
+                                <td>Key aspects for a secure migration of Databases to the Cloud: Challenges and
+                                    Solutions</td>
+                                <td>Yadira-Jazmín Pérez-Castillo, et al.</td>
+                                <td>Phân tích lý thuyết và Đề xuất giải pháp</td>
+                                <td>Rất cao (2025)</td>
+                                <td>4.5/5</td>
+                            </tr>
+                            <tr>
+                                <td colspan="5"><strong>Tạp chí khoa học chuyên ngành</strong></td>
+                            </tr>
+                            <tr>
+                                <td>A Review on Database Migration Strategies, Techniques and Tools</td>
+                                <td>Elamparithi Maniezhilan, V. Anuratha</td>
+                                <td>Tài liệu tổng quan</td>
+                                <td>Trung bình (2015)</td>
+                                <td>3.5/5</td>
+                            </tr>
+                            <tr>
+                                <td>Data-Driven Migration Strategies: Leveraging GenAI for Relational to NoSQL Cloud
+                                    Database Migrations</td>
+                                <td>Anil Malakar</td>
+                                <td>Phân tích lý luận và Đề xuất giải pháp</td>
+                                <td>Rất mới (2025)</td>
+                                <td>4/5</td>
+                            </tr>
+                            <tr>
+                                <td>Multi-cloud database migration: Strategies for seamless data portability</td>
+                                <td>Ellavarasan Asokan</td>
+                                <td>Nghiên cứu thực chứng</td>
+                                <td>Rất mới (2025)</td>
+                                <td>4.5/5</td>
+                            </tr>
+                            <tr>
+                                <td>Security-Aware Database Migration Planning</td>
+                                <td>Utku Umur Acikalin, et al.</td>
+                                <td>Nghiên cứu lý thuyết và Thử nghiệm thuật toán</td>
+                                <td>Mới (2023)</td>
+                                <td>4.5/5</td>
+                            </tr>
+                            <tr>
+                                <td colspan="5"><strong>Sách chuyên khảo</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Principles of Data Integration</td>
+                                <td>AnHai Doan, Alon Halevy, Zachary Ives</td>
+                                <td>Phân tích lý thuyết</td>
+                                <td>Cũ (2012)</td>
+                                <td>5/5</td>
+                            </tr>
+                            <tr>
+                                <td colspan="5"><strong>Các nguồn mở</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Best practices for AWS Database Migration Service</td>
+                                <td>Amazon Web Services</td>
+                                <td>Hướng dẫn kỹ thuật</td>
+                                <td>Rất mới (2025-2026)</td>
+                                <td>4.5/5</td>
+                            </tr>
+                            <tr>
+                                <td>Cloud Migration Best Practices: Step-by-Step Guide for 2026</td>
+                                <td>Susan Miller</td>
+                                <td>Phân tích thực tiễn</td>
+                                <td>Rất mới (2026)</td>
+                                <td>3.5/5</td>
+                            </tr>
+                            <tr>
+                                <td>Database Migration tool of choice?</td>
+                                <td>N/A</td>
+                                <td>Khá mới(2022)</td>
+                                <td>2.5/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="reference-section-header">
+                        <h3>Danh mục tài liệu tham khảo</h3>
+                    </div>
+                    <p class="reference-subtitle">10 tài liệu theo định dạng Harvard (APA 7th):</p>
+                    <ol class="reference-list">
+                        <li>Acikalin, U. U., Caskurlu, B. và Subramani, K. (2023) 'Security-Aware Database Migration
+                            Planning', Constraints, 28(3), tr. 472–505. doi: 10.1007/s10601-023-09351-6.</li>
+                        <li>Amazon Web Services (2026) Best practices for AWS Database Migration Service - AWS Database
+                            Migration Service. AWS User Guide.</li>
+                        <li>Asokan, E. (2025) 'Multi-cloud database migration: Strategies for seamless data
+                            portability', World Journal of Advanced Research and Reviews, 26(01), tr. 1396-1404. doi:
+                            10.30574/wjarr.2025.26.1.1163.</li>
+                        <li>Doan, A., Halevy, A. và Ives, Z. (2012) Principles of Data Integration. Xuất bản lần 1.
+                            Morgan Kaufmann (Elsevier). ISBN: 978-0-12-416044-6.</li>
+                        <li>Elamparithi, M. và Anuratha, V. (2015) 'A Review on Database Migration Strategies,
+                            Techniques and Tools', World Journal of Computer Application and Technology, 3(3), tr.
+                            41-48. doi: 10.13189/wjcat.2015.030301.</li>
+                        <li>Malakar, A. (2025) 'Data-Driven Migration Strategies: Leveraging GenAI for Relational to
+                            NoSQL Cloud Database Migrations', International Journal Of Engineering And Computer Science,
+                            14(09), tr. 27742-27747. doi: 10.18535/ijecs.v14i09.5266.</li>
+                        <li>Miller, S. (2026) 'Cloud Migration Best Practices: Step-by-Step Guide for 2026', BridgeView
+                            IT Consulting.</li>
+                        <li>Olaoye, G. và John, O. (2025) 'Overcoming Data Consistency Challenges in Cloud Database
+                            Migrations', Preprints.org. doi: 10.20944/preprints202501.2155.v1.</li>
+                        <li>Pérez-Castillo, Y.-J., Orantes-Jiménez, S.-D. và Aguirre-Anaya, E. (n.d.) 'Key aspects for a
+                            secure migration of Databases to the Cloud: Challenges and Solutions', Centro de
+                            Investigación en Computación, Instituto Politécnico Nacional (CIC-IPN).</li>
+                        <li>Shaikh, N. F. (2018) 'Data Migration From SQL to MongoDB', ResearchGate. doi:
+                            10.29042/2018-3701-3704.</li>
+                    </ol>
+                    <h3>KẾT LUẬN</h3>
+                    <p>Việc áp dụng các tiêu chí đánh giá nghiêm ngặt giúp xác định các nguồn tài liệu chất lượng, tạo
+                        cơ sở vững chắc cho các nghiên cứu chuyên sâu.</p>
+                    <a href="https://docs.google.com/document/d/1cpYj62v6YKxfBjoL5Tin6SbER3lo6U4F" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left">
+                        <a href="#" data-page="page-work-1" class="btn work-nav-btn">← Bài trước</a>
+                    </div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right">
+                        <a href="#" data-page="page-work-3" class="btn work-nav-btn">Bài tiếp theo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Work 3 -->
+    <main id="page-work-3" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">03 / 06</span>
+                    <h1>Tối ưu hoá Prompt trong học tập</h1>
+                    <p class="article-date">05 tháng 04, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Phân tích và so sánh hiệu quả của các phiên bản prompt khác nhau trong các tác vụ học tập cốt lõi
+                        để tìm ra phương pháp tối ưu.</p>
+                    <h3>QUÁ TRÌNH</h3>
+                    <h4>1. Lựa chọn và phân tích tác vụ học tập</h4>
+                    <p>Tập trung vào 3 tác vụ cốt lõi mà sinh viên thường dùng:</p>
+                    <ul>
+                        <li><strong>Tóm tắt tài liệu:</strong> Mục tiêu là giữ được ý chính mà không mất đi các chi tiết
+                            quan trọng.</li>
+                        <li><strong>Giải thích khái niệm:</strong> Mục tiêu là làm sao để đơn giản hoá kiến thức trừu
+                            tượng mà vẫn đảm bảo tính chính xác.</li>
+                        <li><strong>Tạo bộ câu hỏi ôn tập (flashcards):</strong> Mục tiêu là tạo ra các câu hỏi có tính
+                            chất phân hoá và bám sát vào nội dung bài học.</li>
+                    </ul>
+
+                    <h4>2. Xây dựng các phiên bản prompt</h4>
+                    <h4>Tác vụ 1: Tóm tắt bài đọc học thuật</h4>
+                    <ul>
+                        <li><strong>Cơ bản:</strong> “Hãy tóm tắt văn bản này cho tôi.”
+                            <img src="pages/cns 3/b đơn giản.png" class="step-img">
+                        </li>
+                        <li><strong>Cải tiến:</strong> “Hãy tóm tắt văn bản sau đây trong khoảng ‘X’ chữ. Sử dụng các
+                            gạch đầu dòng để làm nổi bật các luận điểm chính."
+                            <img src="pages/cns 3/b cải tiến.png" class="step-img">
+                        </li>
+                        <li><strong>Nâng cao:</strong> “Bạn là một trợ lý nghiên cứu khoa học. Hãy đọc văn bản sau và
+                            tóm tắt theo cấu trúc: 1. Mục tiêu nghiên cứu; 2. Các phương pháp đã sử dụng; 3. Kết quả đã
+                            đạt được; 4. Kết luận rút ra. Hãy sử dụng ngôn ngữ học thuật nhưng vẫn dễ hiểu và rõ ràng."
+                            <img src="pages/cns 3/b nâng cao 1.png" class="step-img">
+                            <img src="pages/cns 3/b nâng cao 2.png" class="step-img">
+                        </li>
+                    </ul>
+
+                    <h4>Tác vụ 2: Giải thích các khái niệm phức tạp (Ví dụ: Cấu trúc protein)</h4>
+                    <ul>
+                        <li><strong>Cơ bản:</strong> “Giải thích cấu trúc của protein."
+                            <img src="pages/cns 3/c đơn giản.png" class="step-img">
+                        </li>
+                        <li><strong>Cải tiến:</strong> “Giải thích cấu trúc protein và các lý do tại sao chúng lại có
+                            cấu trúc như vậy cùng với các điểm đặc biệt của chúng."
+                            <img src="pages/cns 3/c cải tiến 1.png" class="step-img">
+                            <img src="pages/cns 3/c cải tiến 2.png" class="step-img">
+                        </li>
+                        <li><strong>Nâng cao:</strong> “Bạn là một nhà sinh học, hãy giải thích cho tôi, một người không
+                            có kiến thức sinh học và muốn nắm bắt một cách đơn giản, cấu trúc của các protein và tại sao
+                            chúng lại đặc biệt khó để nghiên cứu như vậy, có thể sử dụng các ví dụ hoặc ẩn dụ như xếp
+                            lego."
+                            <img src="pages/cns 3/c nâng cao 1.png" class="step-img">
+                            <img src="pages/cns 3/c nâng cao 2.png" class="step-img">
+                        </li>
+                    </ul>
+
+                    <h4>Tác vụ 3: Tạo bộ câu hỏi ôn tập (Ví dụ: Môn CTDL và GT ở Đại học)</h4>
+                    <ul>
+                        <li><strong>Cơ bản:</strong> “Tạo 5 câu hỏi ôn tập về môn CTDL và GT.”
+                            <img src="pages/cns 3/d đơn giản.png" class="step-img">
+                        </li>
+                        <li><strong>Cải tiến:</strong> “Tạo một đề trắc nghiệm có kèm đáp án và giải thích cho môn CTDL
+                            và GT của trường X”
+                            <img src="pages/cns 3/d cải tiến 1.png" class="step-img">
+                            <img src="pages/cns 3/d cải tiến 2.png" class="step-img">
+                        </li>
+                        <li><strong>Nâng cao:</strong> “Bạn là một giảng viên đại học. Hãy giúp tôi tạo các bộ đề trắc
+                            nghiệm có đáp án giải thích rõ ràng cho bộ môn CTDL và GT cho Đại học X với các mức độ khó
+                            tăng dần từ Dễ lên Nâng cao để tôi có thể hiểu rõ kiến thức môn này.”
+                            <img src="pages/cns 3/d nâng cao 1.png" class="step-img">
+                            <img src="pages/cns 3/d nâng cao 2.png" class="step-img">
+                        </li>
+                    </ul>
+
+                    <h3>Áp dụng prompt vào công cụ</h3>
+                    <p><strong>Văn bản đã sử dụng:</strong> <a href="https://js.vnu.edu.vn/EES/article/view/1580"
+                            target="_blank">https://js.vnu.edu.vn/EES/article/view/1580</a></p>
+
+                    <h3>Bảng so sánh kết quả thử nghiệm</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tiêu chí</th>
+                                <th>Prompt cơ bản</th>
+                                <th>Prompt cải tiến</th>
+                                <th>Prompt nâng cao</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Độ chính xác</strong></td>
+                                <td>Trung bình, chỉ ở mức khái quát chung chung</td>
+                                <td>Cao, tập trung đúng nội dung</td>
+                                <td>Rất cao, bám sát yêu cầu chuyên môn</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cấu trúc</strong></td>
+                                <td>Khối văn bản dài, thiếu cấu trúc</td>
+                                <td>Có gạch đầu dòng, dễ đọc và nắm bắt ý</td>
+                                <td>Chuyên nghiệp, phân loại rõ ràng</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Độ sâu kiến thức</strong></td>
+                                <td>Chỉ bề nổi, thông tin chung</td>
+                                <td>Đầy đủ thông tin được yêu cầu</td>
+                                <td>Có phân tích, ví dụ minh họa sinh động</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tính ứng dụng</strong></td>
+                                <td>Phải chỉnh sửa nhiều mới dùng được</td>
+                                <td>Dùng được ngay cho việc đọc nhanh, tóm tắt</td>
+                                <td>Có thể dùng để đưa vào tài liệu học tập và ôn thi</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3>Phân tích lý do hiệu quả</h3>
+                    <p>Prompt nâng cao cho ra kết quả vượt trội vì các lý do sau:</p>
+                    <ul>
+                        <li><strong>Role Prompting:</strong> Việc chỉ định nhân vật giúp AI truy xuất cách diễn đạt và
+                            góc nhìn đặc thù, mang lại những phản hồi chính xác hơn trong từng lĩnh vực.</li>
+                        <li><strong>Cấu trúc đầu ra:</strong> Đưa ra khuôn mẫu rõ ràng giúp AI sắp xếp thông tin có trật
+                            tự, tránh viết dài dòng và giúp người đọc dễ nắm bắt.</li>
+                        <li><strong>Chain-of-Thought:</strong> Bắt buộc AI phân tích theo từng giai đoạn sẽ tạo ra chuỗi
+                            lập luận chặt chẽ, hạn chế việc đưa ra đáp án thiếu cơ sở và cải thiện độ chính xác.</li>
+                        <li><strong>Context:</strong> Xác định rõ người tiếp nhận thông tin sẽ giúp AI tinh chỉnh mức độ
+                            phức tạp của từ ngữ cho phù hợp nhất.</li>
+                    </ul>
+
+                    <h3>Nguyên tắc viết prompt hiệu quả</h3>
+                    <ul>
+                        <li>Xác định rõ mục tiêu và vai trò</li>
+                        <li>Cung cấp bối cảnh đủ sâu</li>
+                        <li>Chỉ định đầu ra thật rõ ràng</li>
+                        <li>Gán các tiêu chí chất lượng và ràng buộc</li>
+                        <li>Dùng các few-shot</li>
+                        <li>Tự kiểm tra lại và cải thiện liên tục</li>
+                    </ul>
+                    <h3>KẾT LUẬN</h3>
+                    <p>Prompt nâng cao với kỹ thuật Role Prompting, cấu trúc rõ ràng và Chain-of-Thought mang lại kết
+                        quả vượt trội. Việc nắm vững nguyên tắc viết prompt là chìa khóa để khai thác sức mạnh của AI.
+                    </p>
+                    <a href="https://docs.google.com/document/d/1gcXX3PmNVbBiYlXpRngyZ2y5Bd-AnKIt" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left">
+                        <a href="#" data-page="page-work-2" class="btn work-nav-btn">← Bài trước</a>
+                    </div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right">
+                        <a href="#" data-page="page-work-4" class="btn work-nav-btn">Bài tiếp theo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Work 4 -->
+    <main id="page-work-4" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">04 / 06</span>
+                    <h1>Sử dụng công cụ hợp tác trực tuyến</h1>
+                    <p class="article-date">19 tháng 04, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Ứng dụng các công cụ hợp tác trực tuyến để hoàn thành dự án nhóm một cách hiệu quả và minh bạch.
+                    </p>
+                    <h3>QUÁ TRÌNH</h3>
+                    <h4>1. Bối cảnh dự án</h4>
+                    <p>Dự án bài tập nhóm giữa kỳ môn Nhập môn Công nghệ số và Trí tuệ nhân tạo.<br><strong>Chủ
+                            đề:</strong> Ứng dụng của công nghệ số và trí tuệ nhân tạo trong lĩnh vực Khoa học Sức khoẻ
+                        và Sự sống.</p>
+
+                    <h4>2. Các công cụ được sử dụng</h4>
+                    <ul>
+                        <li><strong>Google Docs:</strong> Lên ý tưởng nội dung, kịch bản thuyết trình. Mọi người có thể
+                            góp ý, sửa đổi trực tiếp ngay trên tài liệu.</li>
+                        <li><strong>Google Meet:</strong> Họp nhóm trực tuyến, có thể chia sẻ màn hình để tập thuyết
+                            trình trước khi quay chính thức.</li>
+                        <li><strong>Google Drive:</strong> Nơi lưu trữ các tài liệu tham khảo trên mạng, các hình ảnh
+                            thu thập được để sử dụng trong slide thuyết trình.</li>
+                    </ul>
+                    <p><strong>Điểm tiện lợi:</strong> Cả ba ứng dụng đều thuộc hệ sinh thái của Google, giảm thiểu tác
+                        vụ đăng nhập giữa các ứng dụng. Không những vậy, Google Meet của ĐHQGHN có thể lập tức duyệt
+                        người dùng thuộc trường học vào, không phải duyệt một cách thủ công.</p>
+
+                    <h3>Lịch sử hoạt động cá nhân trong dự án</h3>
+                    <ul>
+                        <li>Chỉnh sửa, đóng góp nội dung trực tiếp trong tài liệu (Google Docs và Google Drive)
+                            <div class="image-gallery">
+                                <img src="pages/cns 4/hđ 1.1.png" class="step-img">
+                                <img src="pages/cns 4/hđ 1.2.png" class="step-img">
+                            </div>
+                        </li>
+                        <li>Thảo luận, tương tác cùng các thành viên trong nhóm dự án (Messenger, Google Meet)
+                            <div class="image-gallery">
+                                <img src="pages/cns 4/thảo luận 1.png" class="step-img">
+                                <img src="pages/cns 4/thảo luận 2.png" class="step-img">
+                            </div>
+                        </li>
+                        <li><strong>Tổ chức và lưu trữ các tệp tin cá nhân:</strong> Em chia các hình ảnh trong Google
+                            Drive vào các folder bé hơn, từ phần 1 đến phần 5, cùng tên ảnh được đổi thành tên đối tượng
+                            cần chèn vào bài thuyết trình. Ví dụ như ở trong folder Phần 2, em đã tải các hình ảnh minh
+                            hoạ về robot phẫu thuật và đổi tên tệp thành tên các mẫu robot để bạn làm slide có thể hiểu
+                            được đối tượng là gì.
+                            <img src="pages/cns 4/thảo luận 3.png" class="step-img">
+                            <img src="pages/cns 4/thảo luận 4.png" class="step-img">
+                        </li>
+                    </ul>
+
+                    <h3>Mô tả chi tiết các tác vụ đã thực hiện</h3>
+                    <p>Trong dự án này, em đã đảm nhiệm vai trò lên ý tưởng khung nội dung và quản lý tài nguyên số của
+                        nhóm, các tác vụ cụ thể bao gồm:</p>
+                    <p><strong>Xây dựng và biên tập nội dung trên Google Docs:</strong></p>
+                    <ul>
+                        <li><strong>Thiết lập cấu trúc:</strong> Khởi tạo và lên ý tưởng cho kịch bản thuyết trình.</li>
+                        <li><strong>Chỉnh sửa thời gian thực:</strong> Tham gia đóng góp ý kiến/sửa đổi trực tiếp trên
+                            văn bản để đảm bảo tính thống nhất và logic giữa các phần.</li>
+                    </ul>
+                    <p><strong>Quản trị tài nguyên số trên Google Drive:</strong></p>
+                    <ul>
+                        <li><strong>Cấu trúc hoá thư mục:</strong> Chia hệ thống thư mục thành 5 phần nhỏ tương ứng với
+                            các mục trong bài thuyết trình.</li>
+                        <li><strong>Định danh tệp tin:</strong> Đổi toàn bộ hình ảnh thu thập thành tên đối tượng để
+                            thành viên thiết kế slide dễ dàng nhận diện và sử dụng.</li>
+                        <li><strong>Quản lý quyền truy cập:</strong> Thiết lập chế độ “Anyone with the link - Editor"
+                            nhằm đảm bảo luồng công việc không bị gián đoạn khi các thành viên cần bổ sung tư liệu gấp.
+                        </li>
+                    </ul>
+                    <p><strong>Phối hợp giao tiếp và hội thoại nhóm:</strong></p>
+                    <ul>
+                        <li><strong>Tổ chức họp trực tuyến:</strong> Sử dụng Google Meet để trình bày ý tưởng, tập dượt
+                            thuyết trình trước khi quay hình chính thức.</li>
+                        <li><strong>Giải đáp thắc mắc:</strong> Chủ động tương tác, trao đổi với giảng viên qua Zalo để
+                            làm rõ yêu cầu bài tập nhằm giúp nhóm đi đúng hướng, đạt điểm tối đa.</li>
+                    </ul>
+
+                    <h3>Phân tích hiệu quả của các công cụ hợp tác trực tuyến</h3>
+                    <p>Việc sử dụng hệ sinh thái của Google đem lại các lợi ích vượt trội cho em và cả nhóm:</p>
+                    <ul>
+                        <li><strong>Tính đồng nhất và tinh gọn:</strong> Do cả 3 ứng dụng đều cùng hệ sinh thái, không
+                            nhất thiết phải thao tác đăng nhập nhiều lần, hỗ trợ tiết kiệm thời gian và giảm thiểu rủi
+                            ro bảo mật.</li>
+                        <li><strong>Tối ưu hoá tài khoản tổ chức:</strong> Sử dụng email ĐHQGHN giúp truy cập Google
+                            Meet nhanh chóng, không cần phê duyệt thủ công, giúp các buổi họp nhóm diễn ra liền mạch,
+                            đúng giờ.</li>
+                        <li><strong>Hiệu suất làm việc nhóm:</strong> Google Docs cho phép quan sát luồng tư duy của bạn
+                            bè ngay khi họ đang nhập liệu văn bản, từ đó có thể phản biện và bổ sung ý kiến ngay lập
+                            tức, tránh trùng lặp nội dung.</li>
+                        <li><strong>Trực quan hoá tài liệu:</strong> Phân loại thư mục rõ ràng giúp rèn kỹ năng quản lý
+                            thông tin, khiến bài làm có sự chuyên nghiệp và khoa học.</li>
+                    </ul>
+
+                    <h3>Các thách thức gặp phải và cách giải quyết</h3>
+                    <p><strong>Thách thức về sự không đồng bộ trong thời gian biểu:</strong></p>
+                    <ul>
+                        <li><strong>Vấn đề:</strong> Các thành viên có lịch học, sinh hoạt khác nhau, khó có thể họp mặt
+                            đầy đủ để thảo luận kỹ càng.</li>
+                        <li><strong>Cách giải quyết:</strong> Tận dụng tính năng “History" của Google Docs và ghi hình
+                            cuộc gọi của Google Meet để các thành viên có thể theo kịp nội dung đã bỏ lỡ. Đồng thời, chủ
+                            động gửi câu hỏi cho giảng viên và cập nhật câu trả lời vào nhóm để mọi người cùng nắm được
+                            thông tin.</li>
+                    </ul>
+                    <p><strong>Thách thức về rào cản kỹ thuật:</strong></p>
+                    <ul>
+                        <li><strong>Vấn đề:</strong> Một số tiện ích cài đặt thêm (extension) có thể gây chậm máy, ảnh
+                            hưởng đến chất lượng cuộc gọi trực tuyến.</li>
+                        <li><strong>Cách giải quyết:</strong> Hướng dẫn các thành viên kiểm tra, loại bỏ những tiện ích
+                            không cần thiết và chia sẻ màn hình một cách hợp lý để đảm bảo buổi tập dượt diễn ra mượt mà
+                            nhất.</li>
+                    </ul>
+
+                    <h3>KẾT LUẬN</h3>
+                    <p>Dự án này không chỉ giúp em hiểu sâu hơn về ứng dụng của AI và Công nghệ số trong lĩnh vực Khoa
+                        học sức khoẻ và Sự sống, mà còn giúp em hoàn thiện kỹ năng làm việc trong thời đại số hoá.</p>
+                    <p><strong>Kết luận cá nhân:</strong> Kỹ năng sử dụng thành thạo các công cụ hợp tác trực tuyến
+                        không chỉ là yêu cầu về kỹ thuật mà còn là tư duy về sự chia sẻ và tính minh bạch trong công
+                        việc. Tổ chức tệp tin một cách khoa học và phù hợp, chủ động giao tiếp là chìa khoá để hoàn
+                        thành tốt các dự án trong môi trường số hiện nay.</p>
+                    <a href="https://docs.google.com/document/d/1dj1GxLjieZcXjvDBGuzdr5w5epF2h6ZW" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left">
+                        <a href="#" data-page="page-work-3" class="btn work-nav-btn">← Bài trước</a>
+                    </div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right">
+                        <a href="#" data-page="page-work-5" class="btn work-nav-btn">Bài tiếp theo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Work 5 -->
+    <main id="page-work-5" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">05 / 06</span>
+                    <h1>Dự án sáng tạo nội dung số với AI</h1>
+                    <p class="article-date">03 tháng 05, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Mục tiêu của dự án là tạo ra một bài viết phân tích sâu sắc về sự chuyển dịch của môi trường làm
+                        việc từ xa sang mô hình Hybrid working. Bài viết cần có tính thuyết phục cao, số liệu dẫn chứng
+                        cụ thể và hình ảnh trực quan sinh động để thu hút người đọc trên nền tảng số.</p>
+                    <p>Để thực hiện dự án này, tôi đã áp dụng quy trình làm việc kết hợp giữa trí tuệ nhân tạo và tư duy
+                        sáng tạo của con người, sử dụng 3 công cụ chủ đạo:</p>
+                    <ul>
+                        <li><strong>Gemini</strong> để hỗ trợ lên ý tưởng, dàn ý và viết nội dung thô.</li>
+                        <li><strong>ChatGPT</strong> để tạo ra các hình ảnh minh hoạ mang tính nghệ thuật và tương lai.
+                        </li>
+                        <li><strong>Canva AI</strong> để thiết kế bố cục và tạo infographic tổng hợp.</li>
+                    </ul>
+
+                    <h3>QUÁ TRÌNH</h3>
+                    <p>Trong phần này, tôi mô tả chi tiết 3 giai đoạn sử dụng công cụ, các câu lệnh prompt đã dùng và
+                        cách tôi chỉnh sửa để đảm bảo yếu tố con người chiếm trên 50% giá trị sản phẩm cuối cùng.</p>
+
+                    <h4>Giai đoạn 1: Xây dựng nội dung văn bản với Gemini</h4>
+                    <ul>
+                        <li><strong>Mục tiêu:</strong> Tạo dàn ý chi tiết và viết các đoạn nội dung nền tảng.</li>
+                        <li><strong>Prompt sử dụng:</strong> Hãy đóng vai một chuyên viên bán hàng, hãy giới thiệu sản
+                            phẩm Khô gà ăn vặt, đặc biệt cho nhóm đối tượng hay thức muộn. Tập trung vào các yếu tố an
+                            toàn thực phẩm, lành mạnh và giá cả phải chăng. Giọng văn thu hút và gần gũi.</li>
+                        <li><strong>Kết quả từ AI:</strong> Gemini bắt đầu bằng lời chào cực thân thiện, nói trúng vấn
+                            đề của nhiều người phải thức khuya, nỗi lo các vấn đề phát sinh và đưa ra các giải pháp với
+                            những yếu tố người tiêu dùng quan tâm kể trên. Tuy nhiên, ngôn ngữ còn chưa quá tự nhiên và
+                            thiếu ví dụ, dẫn chứng thực tế và các thông tin chi tiết.</li>
+                        <li><strong>Chỉnh sửa và Tích hợp của con người:</strong> Tôi giữ lại đa phần các ý và thực hiện
+                            thêm các thay đổi:
+                            <ul>
+                                <li>Chỉnh sửa ngôn từ cho tự nhiên hơn.</li>
+                                <li>Bổ sung số liệu thống kê thực tế từ báo cáo thị trường và các ví dụ dẫn chứng cho
+                                    các quảng bá trong bài.</li>
+                                <li>Điều chỉnh giọng văn vẫn thân thiện nhưng không quá gần gũi, cảm giác thiếu chuyên
+                                    nghiệp.</li>
+                            </ul>
+                            <div class="image-gallery">
+                                <img src="pages/cns 5/giai đoạn 1.1.png" class="step-img">
+                                <img src="pages/cns 5/giai đoạn 1.2.png" class="step-img">
+                                <img src="pages/cns 5/giai đoạn 1.3.png" class="step-img">
+                                <img src="pages/cns 5/giai đoạn 1.4.png" class="step-img">
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h4>Giai đoạn 2: Tạo hình minh hoạ với ChatGPT</h4>
+                    <ul>
+                        <li><strong>Mục tiêu:</strong> Tạo ảnh bìa bài viết thể hiện sự hấp dẫn của khô gà với các
+                            nguyên liệu như lá chanh, ớt tươi.</li>
+                        <li><strong>Prompt sử dụng:</strong> A transparent glass jar filled with spicy shredded dried
+                            chicken, sitting on a modern working desk next to an open laptop and a mouse, dark room with
+                            warm desk lamp light illuminating the chicken, cozy and focused atmosphere, soft bokeh
+                            background, high quality commercial photography. --ar 4:3 --v 6.0</li>
+                        <li><strong>Kết quả từ AI:</strong> ChatGPT cho ra 1 bức ảnh khá ấn tượng về mặt thị giác. Ánh
+                            sáng làm nổi bật lên lọ khô gà trong trời tối, tăng cảm giác ngon miệng.</li>
+                        <li><strong>Chỉnh sửa và Tích hợp của con người:</strong> Mặc dù ảnh rất đẹp nhưng còn thiếu và
+                            thừa chi tiết, thiếu nhãn dán cần thiết. Tôi đã sửa prompt để thêm màu xanh từ lá chanh và
+                            thêm nhãn dán, zoom lại và bỏ bớt chi tiết thừa.
+                            <div class="image-gallery">
+                                <img src="pages/cns 5/gđ 2.1.png" class="step-img">
+                                <img src="pages/cns 5/gđ 2.2.png" class="step-img">
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h4>Giai đoạn 3: Thiết kế và hoàn thiện với Canva AI</h4>
+                    <ul>
+                        <li><strong>Mục tiêu:</strong> Kết hợp văn bản và hình ảnh thành sản phẩm cuối cùng, tạo
+                            Infographic tóm tắt.</li>
+                        <li><strong>Quy trình:</strong> Tôi đưa văn bản đã chốt ở giai đoạn 1 và hình ảnh ở giai đoạn 2
+                            vào Canva. Tôi dùng tính năng Magic Design để gợi ý bố cục cho Infographic dựa trên các ý
+                            chính.</li>
+                        <li><strong>Prompt hỗ trợ thiết kế:</strong> Tạo infographic quảng cáo, phong cách sinh động,
+                            màu xanh lá nhạt chủ đạo.</li>
+                        <li><strong>Kết quả và Chỉnh sửa:</strong> AI gợi ý 1 bố cục hơi rối mắt, font nhìn chưa quá hợp
+                            lý. Tôi phải:
+                            <ul>
+                                <li>Thay toàn bộ font sang bộ có hỗ trợ tiếng Việt.</li>
+                                <li>Sắp xếp lại bố cục cho hợp lý hơn.</li>
+                                <li>Điều chỉnh màu sắc để tăng độ tương phản.</li>
+                            </ul>
+                            <div class="image-gallery">
+                                <img src="pages/cns 5/gđ 3.1.png" class="step-img">
+                                <img src="pages/cns 5/gđ 3.2.png" class="step-img">
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h3>SO SÁNH VÀ PHÂN TÍCH HIỆU QUẢ CÔNG CỤ</h3>
+                    <p>Qua quá trình thực hiện dự án, tôi đã có sự so sánh chi tiết giữa các công cụ đã sử dụng và các
+                        lựa chọn thay thế khác.</p>
+                    <ul>
+                        <li><strong>Về khả năng tạo văn bản: Gemini so với ChatGPT:</strong> Gemini có ưu điểm vượt trội
+                            về khả năng hiểu ngữ cảnh dài và tạo ra văn phong tự nhiên, ít mang tính robot hơn ChatGPT ở
+                            phiên bản miễn phí. Khi tôi yêu cầu viết một đoạn văn giàu cảm xúc, Gemini làm tốt hơn,
+                            trong khi ChatGPT thường lặp từ và cấu trúc câu cứng nhắc. Tuy nhiên, tốc độ phản hồi của
+                            Gemin đôi khi chậm hơn.</li>
+                        <li><strong>Về khả năng tạo ảnh: ChatGPT so với Midjourney:</strong> ChatGPT Image Gen 2.0 hiểu
+                            prompt đơn giản tốt hơn và tích hợp ngay trong ChatGPT rất tiện lợi, nhưng chất lượng ảnh
+                            đầu ra thường mang cảm giác hoạt hình hoặc kỹ thuật số quá đà. Midjourney là công cụ mạnh về
+                            tính thẩm mỹ và độ chi tiết nghệ thuật, tuy nhiên phải trả phí. Với yêu cầu về tính hiện
+                            thực và điện ảnh cho bài viết này, ChatGPT là lựa chọn ổn hơn.</li>
+                        <li><strong>Về hỗ trợ thiết kế: Canva Al so với Adobe Firefly:</strong> Canva Al hướng tới người
+                            dùng phổ thông với khả năng dàn trang nhanh chóng, tính năng Magic Design giúp tiết kiệm 70%
+                            thời gian dựng bố cục ban đầu. Adobe Firefly mạnh mẽ hơn trong việc chỉnh sửa chi tiết bên
+                            trong bức ảnh như xóa vật thể hoặc mở rộng ảnh, nhưng lại không hỗ trợ dàn trang thiết kế
+                            tổng thể tốt như Canva và cần nhiều kỹ thuật hơn cho người không chuyên. Vì vậy, tôi chọn
+                            Canva để tích hợp sản phẩm cuối cùng.</li>
+                    </ul>
+
+                    <h3>PHÂN TÍCH VAI TRÒ CỦA AI VÀ BÀI HỌC KINH NGHIỆM</h3>
+                    <p>Đây là phần phân tích sâu về tác động của AI đối với quy trình làm việc của tôi, đáp ứng tiêu chí
+                        tư duy phản biện mức độ cao.</p>
+
+                    <p><strong>Phân tích vai trò: Trợ lý đắc lực nhưng không phải người quyết định</strong><br>AI đã
+                        thực hiện xuất sắc vai trò của một người khởi tạo và một thợ gia công cần mẫn.</p>
+                    <ul>
+                        <li><strong>Điểm mạnh:</strong> AI giúp xóa bỏ nỗi sợ trang giấy trắng. Thay vì mất 2 giờ để
+                            nghĩ ra cấu trúc bài viết, tôi chỉ mất 5 phút để có 3 lựa chọn dàn ý. Khả năng tạo hình ảnh
+                            của ChatGPT vượt xa kỹ năng vẽ tay của tôi, giúp hiện thực hóa ý tưởng trong đầu thành thị
+                            giác chỉ trong vài giây.</li>
+                        <li><strong>Điểm hạn chế:</strong> AI hoàn toàn thiếu sự thấu cảm và hiểu biết sâu sắc về
+                            marketing. Các nhận định của Gemini về thị trường chỉ là đống dữ liệu từ năm ngoái. Nếu
+                            không có sự chỉnh sửa và lồng ghép kinh nghiệm cá nhân của tôi, bài viết sẽ trở nên lỗi thời
+                            và không hợp lý.</li>
+                    </ul>
+
+                    <p><strong>Sự thay đổi trong quy trình sáng tạo:</strong><br>Quy trình làm việc của tôi đã chuyển
+                        dịch từ Sáng tạo từ đầu sang Ra lệnh - Chọn lọc - Tinh chỉnh. Trước đây, tôi dành 80% thời gian
+                        để viết nháp và thiết kế thôi. Hiện nay, tôi dành 20% thời gian để nghĩ prompt chất lượng, 30%
+                        để AI chạy các phương án, và 50% thời gian quan trọng nhất để biên tập, kiểm chứng thông tin và
+                        thổi hồn vào sản phẩm. Điều này giúp năng suất tăng lên gấp đôi nhưng vẫn đảm bảo chất lượng
+                        cao.</p>
+
+                    <p><strong>Các vấn đề đạo đức và trách nhiệm:</strong><br>Trong quá trình sử dụng, tôi nhận thấy rõ
+                        vấn đề về bản quyền và tính xác thực.</p>
+                    <ul>
+                        <li>Thứ nhất, các hình ảnh do AI tạo ra có thể vô tình sao chép phong cách của các nghệ sĩ mà
+                            không xin phép. Do đó, tôi luôn cố gắng tạo ra các prompt mô tả chi tiết phong cách riêng
+                            thay vì dùng tên nghệ sĩ cụ thể.</li>
+                        <li>Thứ hai là vấn đề ảo giác thông tin. Claude đôi khi bịa ra các số liệu nghe rất thuyết phục.
+                            Bài học rút ra là người sáng tạo nội dung không bao giờ được tin tưởng tuyệt đối vào số liệu
+                            do AI đưa ra mà phải luôn có bước kiểm chứng từ nguồn chính thống. Trách nhiệm cuối cùng về
+                            độ chính xác vẫn thuộc về con người, không phải máy móc.</li>
+                    </ul>
+
+                    <h3>KẾT LUẬN</h3>
+                    <p>Dự án này đã chứng minh rằng AI tạo sinh là một đòn bẩy mạnh mẽ cho sự
+                        sáng tạo. Để đạt hiệu quả
+                        tối ưu, người dùng cần nắm vững kỹ thuật viết prompt, nhưng quan trọng hơn là phải có tư duy
+                        phản biện sắc bén để làm chủ công cụ, biến đầu ra của máy móc thành sản phẩm mang đậm dấu ấn cá
+                        nhân.</p>
+                    <a href="https://docs.google.com/document/d/1FVEGf1294Ywd68ZLdaIdEYZnl3vRv0uF" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left">
+                        <a href="#" data-page="page-work-4" class="btn work-nav-btn">← Bài trước</a>
+                    </div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right">
+                        <a href="#" data-page="page-work-6" class="btn work-nav-btn">Bài tiếp theo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Work 6 -->
+    <main id="page-work-6" class="spa-page" style="display:none;">
+        <section class="work-detail">
+            <div class="container">
+                <div class="work-detail-header">
+                    <span class="work-number">06 / 06</span>
+                    <h1>Sử dụng AI có trách nhiệm</h1>
+                    <p class="article-date">17 tháng 05, 2026</p>
+                </div>
+                <div class="work-detail-body">
+                    <h3>MỤC TIÊU</h3>
+                    <p>Trong bối cảnh chuyển đổi số mạnh mẽ, trí tuệ nhân tạo (Artificial Intelligence – AI) đang ngày
+                        càng được ứng dụng rộng rãi trong giáo dục đại học. Các công cụ AI có khả năng hỗ trợ sinh viên
+                        trong nhiều hoạt động học tập như tìm kiếm thông tin, gợi ý ý tưởng, chỉnh sửa ngôn ngữ và tổng
+                        hợp tài liệu. Tuy nhiên, việc sử dụng AI cũng đặt ra nhiều thách thức liên quan đến đạo đức học
+                        thuật, tính trung thực và trách nhiệm cá nhân của người học.</p>
+                    <p>Nếu được sử dụng đúng cách, AI có thể trở thành một trợ lý học tập hiệu quả giúp sinh viên nâng
+                        cao hiệu suất học tập và khả năng tiếp cận tri thức. Ngược lại, việc lạm dụng AI hoặc sử dụng AI
+                        không minh bạch có thể dẫn đến các hành vi gian lận học thuật, làm suy giảm năng lực tư duy độc
+                        lập và ảnh hưởng tiêu cực đến quá trình đào tạo.</p>
+                    <p>Vì vậy, bài báo cáo này tập trung phân tích việc sử dụng AI có trách nhiệm trong học tập và
+                        nghiên cứu, thông qua việc tìm hiểu chính sách của các trường đại học, mô tả quá trình sử dụng
+                        AI trong một nhiệm vụ học tập cụ thể, phân tích các vấn đề đạo đức liên quan và xây dựng bộ
+                        nguyên tắc cá nhân về sử dụng AI một cách minh bạch và hiệu quả.</p>
+
+                    <h3>QUÁ TRÌNH</h3>
+                    <h4>1. CHÍNH SÁCH CỦA TRƯỜNG ĐẠI HỌC VỀ VIỆC SỬ DỤNG AI</h4>
+                    <p>Hiện nay, nhiều trường đại học tại Việt Nam đang từng bước xây dựng các quy định và hướng dẫn
+                        liên quan đến việc sử dụng AI trong giảng dạy và học tập. Bài báo cáo này tham khảo định hướng
+                        chung từ Đại học Quốc gia TPHCM – một trong những hệ thống đại học lớn tại Việt Nam.</p>
+                    <ol>
+                        <li><strong>Quan điểm chung về AI trong học thuật:</strong> Các trường đại học nhìn nhận AI là
+                            một công cụ hỗ trợ học tập, không phải là công cụ thay thế hoàn toàn vai trò của sinh viên.
+                            AI được khuyến khích sử dụng để hỗ trợ nghiên cứu, tìm kiếm tài liệu, cải thiện kỹ năng viết
+                            và phát triển ý tưởng.</li>
+                        <li><strong>Những điểm được phép:</strong>
+                            <ul>
+                                <li>Sử dụng AI để gợi ý ý tưởng, dàn ý</li>
+                                <li>Hỗ trợ kiểm tra ngữ pháp, diễn đạt</li>
+                                <li>Tổng hợp thông tin ban đầu phục vụ nghiên cứu</li>
+                            </ul>
+                        </li>
+                        <li><strong>Những điểm không được phép:</strong>
+                            <ul>
+                                <li>Dùng AI để tạo toàn bộ bài và nộp nguyên văn</li>
+                                <li>Sử dụng AI trong thi cử khi chưa được cho phép</li>
+                                <li>Không khai báo việc sử dụng AI trong các bài tập yêu cầu tính trung thực cao</li>
+                            </ul>
+                        </li>
+                        <li><strong>Trách nhiệm của sinh viên:</strong> Sinh viên phải chịu hoàn toàn trách nhiệm về nội
+                            dung bài nộp, kể cả khi có sử dụng AI. Việc minh bạch và trung thực trong học thuật được xem
+                            là yếu tố cốt lõi trong môi trường đại học.</li>
+                    </ol>
+
+                    <h4>2. THỰC HIỆN NHIỆM VỤ HỌC TẬP VỚI SỰ HỖ TRỢ CỦA AI</h4>
+                    <ol>
+                        <li><strong>Mô tả nhiệm vụ:</strong> Nhiệm vụ được lựa chọn là viết một bài luận ngắn về việc sử
+                            dụng AI có trách nhiệm trong học tập đại học. Đây là một chủ đề mang tính học thuật và có
+                            liên quan trực tiếp đến môn học.</li>
+                        <li><strong>Các prompt đã sử dụng:</strong>
+                            <ul>
+                                <li>“Hãy liệt kê các lợi ích của AI trong học tập đại học.”</li>
+                                <li>“Những rủi ro đạo đức khi sinh viên lạm dụng AI là gì?”</li>
+                            </ul>
+                        </li>
+                        <li><strong>Đầu ra của AI:</strong> AI cung cấp danh sách các lợi ích như tiết kiệm thời gian,
+                            cá nhân hóa học tập, hỗ trợ nghiên cứu; đồng thời chỉ ra các rủi ro như đạo văn, phụ thuộc
+                            công nghệ và suy giảm tư duy phản biện.</li>
+                        <li><strong>Quá trình đánh giá và chỉnh sửa:</strong> Sau khi nhận được đầu ra từ AI, người viết
+                            đã:
+                            <ul>
+                                <li>Đọc kỹ và đánh giá mức độ phù hợp với yêu cầu học thuật</li>
+                                <li>Loại bỏ các ý mang tính chung chung</li>
+                                <li>Viết lại toàn bộ nội dung bằng ngôn ngữ cá nhân</li>
+                                <li>Bổệsung ví dụ và quan điểm cá nhân</li>
+                            </ul>
+                            Quá trình này giúp đảm bảo bài viết mang tính học thuật, phản ánh năng lực tư duy của người
+                            học thay vì phụ thuộc hoàn toàn vào AI.
+                        </li>
+                        <li><strong>Minh bạch trong việc sử dụng AI:</strong> Bài viết này có sử dụng công cụ AI
+                            (ChatGPT) để hỗ trợ gợi ý ý tưởng và định hướng nội dung. Tác giả chịu trách nhiệm chỉnh
+                            sửa, đánh giá và hoàn thiện toàn bộ nội dung cuối cùng.</li>
+                    </ol>
+
+                    <h4>3. PHÂN TÍCH CÁC VẤN ĐỀ ĐẠO ĐỨC TRONG SỬ DỤNG AI</h4>
+                    <ol>
+                        <li><strong>Ranh giới giữa hỗ trợ hợp lý và gian lận học thuật:</strong> Việc sử dụng AI trở
+                            thành gian lận khi sinh viên sao chép trực tiếp nội dung do AI tạo ra và nộp như bài làm của
+                            mình. Ngược lại, sử dụng AI để tham khảo, gợi ý và hỗ trợ cải thiện bài viết được xem là hợp
+                            lý.</li>
+                        <li><strong>Quyền sở hữu trí tuệ và trích dẫn:</strong> Nội dung do AI tạo ra thường dựa trên dữ
+                            liệu huấn luyện từ nhiều nguồn khác nhau. Do đó, sinh viên cần thận trọng trong việc sử dụng
+                            và phải minh bạch khi AI có đóng góp vào quá trình học tập.</li>
+                        <li><strong>Tác động đến quá trình học tập:</strong>
+                            <ul>
+                                <li><strong>Tích cực:</strong> giúp sinh viên tiếp cận kiến thức nhanh hơn</li>
+                                <li><strong>Tiêu cực:</strong> làm giảm khả năng tư duy độc lập nếu lạm dụng</li>
+                            </ul>
+                            <em>-> Việc sử dụng AI cần đi kèm với ý thức tự học và tự phát triển năng lực cá nhân.</em>
+                        </li>
+                    </ol>
+
+                    <h4>4. BỘ NGUYÊN TẮC CÁ NHÂN SỬ DỤNG AI CÓ TRÁCH NHIỆM</h4>
+                    <ul>
+                        <li>AI chỉ đóng vai trò hỗ trợ, không thay thế tư duy cá nhân</li>
+                        <li>Luôn kiểm tra và chỉnh sửa nội dung AI tạo ra</li>
+                        <li>Không sao chép nguyên văn đầu ra của AI</li>
+                        <li>Minh bạch việc sử dụng AI trong học thuật</li>
+                        <li>Tuân thủ quy định của nhà trường</li>
+                        <li>Sử dụng AI để nâng cao năng lực, không để lệ thuộc</li>
+                    </ul>
+
+                    <img src="pages/cns 6/infographic.png" class="step-img">
+
+                    <h3>KẾT LUẬN</h3>
+                    <p>AI là một công cụ mạnh mẽ trong thời đại số, mang lại nhiều cơ hội cho
+                        giáo dục đại học. Tuy
+                        nhiên, giá trị thực sự của AI chỉ được phát huy khi người học sử dụng nó một cách có trách
+                        nhiệm, minh bạch và phù hợp với đạo đức học thuật. Việc xây dựng nhận thức đúng đắn và bộ nguyên
+                        tắc cá nhân trong sử dụng AI sẽ giúp sinh viên vừa tận dụng được lợi ích công nghệ, vừa bảo vệ
+                        tính trung thực và chất lượng học tập lâu dài.</p>
+                    <a href="https://docs.google.com/document/d/1f1w7NeZWH_IiivuV9eh7lZjRtS7HbDws" target="_blank"
+                        class="drive-link-card">
+                        <div class="drive-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="#db4a39" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                                <line x1="10" y1="9" x2="8" y2="9" />
+                            </svg></div>
+                        <div class="drive-text">
+                            <h4>Tài liệu / Báo cáo gốc</h4>
+                            <p>Xem hoặc tải xuống báo cáo chi tiết trên Google Drive</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="work-nav">
+                    <div class="work-nav-left">
+                        <a href="#" data-page="page-work-5" class="btn work-nav-btn">← Bài trước</a>
+                    </div>
+                    <div class="work-nav-center">
+                        <a href="#" data-page="page-portfolio" class="btn work-nav-btn">Danh sách các bài</a>
+                    </div>
+                    <div class="work-nav-right"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════ SUMMARY PAGE ═══════════ -->
+    <main id="page-summary" class="spa-page" style="display:none;">
+        <section class="summary-page">
+            <div class="container">
+                <h1>Tổng kết</h1>
+
+                <div class="summary-section">
+                    <h2>Những điều đã rút ra được</h2>
+                    <p>Trí tuệ nhân tạo là công cụ hỗ trợ mạnh mẽ, nhưng tư duy phản biện và việc sử dụng có trách
+                        nhiệm, tuân thủ đạo đức học thuật mới là yếu tố quyết định chất lượng.</p>
+                    <p>Kỹ năng quản lý tệp tin khoa học, giao tiếp chủ động và quy trình đánh giá tài liệu khắt khe là
+                        nền tảng bắt buộc để làm việc nhóm và nghiên cứu hiệu quả.</p>
+                </div>
+
+                <div class="summary-section">
+                    <h2>Kiến thức và Kỹ năng đã học được</h2>
+                    <p>Nắm vững kỹ năng thao tác từ quản lý thư mục cơ bản đến việc vận hành hệ sinh thái làm việc nhóm
+                        trực tuyến và đánh giá tài liệu học thuật theo tiêu chuẩn.</p>
+                    <p>Làm chủ đa dạng các công cụ AI tạo sinh (Gemini, ChatGPT, Canva, Consensus) và thành thạo kỹ
+                        thuật thiết kế Prompt chuyên sâu để tối ưu hóa việc nghiên cứu, sáng tạo.</p>
+                </div>
+
+                <div class="summary-section">
+                    <h2>Những khó khăn gặp phải và Cách xử lý</h2>
+                    <p>Vượt qua các rào cản về thời gian và kỹ thuật trong làm việc nhóm bằng cách tận dụng tính năng
+                        lưu trữ lịch sử, ghi hình trực tuyến và chủ động tối ưu thiết bị cá nhân.</p>
+                    <p>Xử lý triệt để tình trạng AI sinh nội dung lan man hoặc ảo giác thông tin bằng cách thiết lập cấu
+                        trúc Prompt chặt chẽ và luôn kiểm chứng chéo với các nguồn dữ liệu chính thống.</p>
+                </div>
+
+                <div class="summary-section">
+                    <h2>Những điều tâm đắc nhất</h2>
+                    <p>Trải nghiệm bước nhảy vọt về năng suất khi chuyển đổi quy trình làm việc sang phương thức "Ra
+                        lệnh - Chọn lọc - Tinh chỉnh" kết hợp cùng sức mạnh của AI.</p>
+                    <p>Khả năng ứng dụng AI linh hoạt để giải quyết đa dạng tác vụ: bóc tách dữ liệu phức tạp thần tốc,
+                        thiết kế ấn phẩm trực quan và tạo bộ câu hỏi ôn tập chuyên sâu.</p>
+                </div>
+
+                <div class="summary-section" style="border-bottom: none;">
+                    <h2>Kinh nghiệm và Chuẩn bị cho tương lai</h2>
+                    <p>Hình thành kỷ luật số vững chắc thông qua thói quen quản trị tài nguyên có hệ thống và luôn duy
+                        trì tư duy phản biện độc lập trước mọi nguồn dữ liệu.</p>
+                    <p>Sẵn sàng tâm thế làm chủ công nghệ, kết hợp linh hoạt giữa năng lực nghiên cứu cá nhân và kỹ năng
+                        điều phối nhóm để tự tin tiếp cận các dự án phức tạp hơn.</p>
+                </div>
+
+                <hr style="margin: 40px -10vw; border: none; border-top: 1px solid var(--grid-border);">
+
+                <div class="thank-you-banner">
+                    <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Big star -->
+                        <path
+                            d="M30 10 C 30 25, 45 30, 45 30 C 30 30, 30 50, 30 50 C 30 35, 15 30, 15 30 C 30 30, 30 10, 30 10 Z"
+                            fill="rgba(255,255,255,0.9)" />
+                        <!-- Medium star -->
+                        <path
+                            d="M45 5 C 45 12.5, 52.5 15, 52.5 15 C 45 15, 45 25, 45 25 C 45 17.5, 37.5 15, 37.5 15 C 45 15, 45 5, 45 5 Z"
+                            fill="rgba(255,255,255,0.9)" />
+                        <!-- Small star -->
+                        <path
+                            d="M15 15 C 15 20, 20 22.5, 20 22.5 C 15 22.5, 15 30, 15 30 C 15 25, 10 22.5, 10 22.5 C 15 22.5, 15 15, 15 15 Z"
+                            fill="rgba(255,255,255,0.9)" />
+                    </svg>
+                    <h3>Cảm ơn bạn đã ghé thăm!</h3>
+                    <p>Mỗi bước đi ngày hôm nay là một phần của hành trình viết nên câu chuyện của riêng bạn, nên đừng
+                        buồn vì những điều đã qua mà hãy luôn hướng tới tương lai!</p>
+                </div>
+
+                <div class="work-nav"
+                    style="border-top: none; justify-content: center; margin-top: 40px; margin-bottom: 40px;">
+                    <a href="#" data-page="page-home" class="btn work-nav-btn">Trở về trang chính</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-top-line"></div>
+
+            <div class="footer-middle-row">
+                <div class="footer-huge-text">
+                    <h2>DIGITAL<br>PORTFOLIO</h2>
+                </div>
+                <div style="align-self: center;">
+                    <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="btn">Quay
+                        lại đầu trang</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 by Dang Xuan Bach. Powered with &lt;3</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
